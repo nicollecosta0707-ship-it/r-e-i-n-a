@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts para una tipografía elegante y legible -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS para un diseño moderno y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos personalizados para el gradiente de fondo y fuentes */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDF2F8; /* Rosa muy claro */
+            color: #111827; /* Negro casi completo para el texto */
+        }
+        .elegant-heading {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .golden-text {
+            color: #D4AF37; /* Dorado */
+        }
+        /* Animación para que los elementos aparezcan suavemente */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        /* Estilos para el sello SVG */
+        .reinas-seal text.outer-text {
+            fill: #D4AF37; /* Dorado */
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .reinas-seal text.inner-text {
+            fill: #D4AF37; /* Dorado */
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+            font-size: 16px;
+        }
+        .reinas-seal circle {
+            stroke: #D4AF37; /* Dorado */
+            stroke-width: 2;
+            fill: none;
+        }
+        .reinas-seal circle.inner-circle {
+            stroke: #F5F5DC; /* Blanco/beige para el contraste */
+        }
+    </style>
+    <title>Presentación Profesional - Nicolle Costa</title>
+</head>
+<body class="flex items-center justify-center min-h-screen p-8 text-center">
+    <div class="bg-white/70 backdrop-blur-sm rounded-3xl shadow-xl p-8 md:p-12 max-w-4xl w-full border border-[#D4AF37]/50 animate-fade-in">
+
+        <!-- Sello de la marca SVG -->
+        <div class="flex justify-center mb-4">
+            <svg class="reinas-seal w-32 h-32 md:w-40 md:h-40" viewBox="0 0 100 100">
+                <defs>
+                    <path id="circlePath"
+                        d="M 50, 50
+                           m -35, 0
+                           a 35,35 0 1,1 70,0
+                           a 35,35 0 1,1 -70,0" />
+                </defs>
+                <circle cx="50" cy="50" r="35" />
+                <text class="outer-text">
+                    <textPath href="#circlePath" startOffset="50%" text-anchor="middle">
+                        Reinas Desde La Cuna
+                    </textPath>
+                </text>
+                <circle class="inner-circle" cx="50" cy="50" r="30" />
+                <text class="inner-text" x="50" y="50" text-anchor="middle" dominant-baseline="middle">
+                    CAPES
+                </text>
+            </svg>
+        </div>
+
+        <!-- Título y subtítulo de la presentación -->
+        <h1 class="elegant-heading text-4xl md:text-5xl font-bold golden-text mb-2">Nicolle Alexandra Costa Bernal</h1>
+        <p class="text-xl md:text-2xl mb-6">Psicóloga en Formación y Creadora de 'Reinas Desde La Cuna'</p>
+
+        <!-- Contenido principal -->
+        <div class="space-y-8 text-left max-w-2xl mx-auto">
+            <!-- Sección: Quién Soy y Mi Objetivo -->
+            <div>
+                <h2 class="elegant-heading text-3xl md:text-4xl font-bold golden-text mb-2">Mi Objetivo</h2>
+                <p class="text-base md:text-lg leading-relaxed">
+                    Mi misión es fusionar la ciencia de la mente con el arte del empoderamiento personal. Como estudiante de psicología, mi objetivo es guiar a las mujeres en el descubrimiento de sus propias "CAPES" —esa fuerza invisible que las capacita para reinar en sus vidas con <strong>confianza, amor, poder, estilo y seguridad</strong>.
+                </p>
+            </div>
+            
+            <!-- Sección: Mi Camino Académico y lo que Busco -->
+            <div>
+                <h2 class="elegant-heading text-3xl md:text-4xl font-bold golden-text mb-2">Mi Camino</h2>
+                <p class="text-base md:text-lg leading-relaxed">
+                    Actualmente, mi camino académico me lleva a las profundidades de la psicología, con un enfoque especializado en <strong>neurociencia y desarrollo personal</strong>. Busco integrar el conocimiento científico con herramientas prácticas para que el crecimiento no sea solo un concepto, sino una realidad tangible. Mi aspiración es ofrecer una perspectiva holística y fundamentada que impulse a cada mujer a crear su propia realidad.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Derechos de autor -->
+        <div class="mt-8 text-sm text-gray-500">
+            <p>&copy; Reinas Desde La Cuna. Todos los derechos reservados.</p>
+            <p class="mt-1">Creado por Nicolle Alexandra Costa Bernal.</p>
+        </div>
+    </div>
+</body>
+</html>
